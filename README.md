@@ -153,14 +153,7 @@ Scalable chat application with end-to-end encryption, file sharing, and AI-power
 - Optimized interest rate models improving profitability
 - Implemented predictive models based on data analysis
 - Led cross-functional collaboration with finance and risk teams
-
-### 🏦 **Financial Products Controller** @ Citi
-*November 2021 - May 2022*
-- Analyzed P&L for financial products in capital markets
-- Prepared market commentary explaining significant movements
-- Collaborated with multifunctional teams (front office, risk, operations)
-
----
+  
 
 ## 🎓 Education & Certifications
 
