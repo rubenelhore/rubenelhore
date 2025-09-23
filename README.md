@@ -2,7 +2,7 @@
 
 <div align="center">
   
-### Full Stack Developer & Tech Entrepreneur 🚀
+### Full Stack Developer, Tech Entrepreneur & Data Scientist 🚀
 ### Co-Founder/CEO @ Simonkey | EdTech | Revolutionizing education in Mexico
 
 [![Email](https://img.shields.io/badge/Email-ruben.elhore@gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ruben.elhore@gmail.com)
