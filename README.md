@@ -99,31 +99,45 @@ developer.startup.launch();
 
 ## 🏆 Featured Projects
 
-### 🎓 [Simonkey EdTech Platform](https://simonkey.mx)
+### 🎓 [Simonkey EdTech Platform](https://simonkey.ai)
 AI-powered educational platform with personalized learning paths, real-time analytics, and adaptive content delivery.
 
 **Tech Stack:** `React` `TypeScript` `Firebase` `Google AI` `Tailwind CSS`
 
 ---
 
-### 🤖 [AI Document Analyzer](https://github.com/rubenelhore/ai-document-analyzer)
+### ⚖️ [AI Legal Advisor](https://lexiaconsultores.com.mx)
+Legal advisor for any legal issue, specialized in the mexican law
+
+**Tech Stack:** `React` `Vite` `Firebase` `Typescript` 'Gemini API'
+
+---
+
+### 🤖 [Intelligent Document Analyzer](https://ai-chatbot-c0bed.web.app)
 Advanced document processing system with vector embeddings, semantic search, and intelligent Q&A capabilities.
 
 **Tech Stack:** `React` `Pinecone` `OpenAI` `PDF-Parse` `Node.js`
 
 ---
 
-### 💰 [Fintech Risk Assessment API](https://github.com/rubenelhore/fintech-risk-api)
+### 💰 [Fintech Risk Assessment API](https://github.com/rubenelhore/Algorithmic-Trading-Basic-System)
 Machine learning-powered risk assessment system for financial products with predictive models and real-time scoring.
 
 **Tech Stack:** `Python` `FastAPI` `Scikit-learn` `PostgreSQL` `Docker`
 
 ---
 
-### 💬 [Real-time Chat Application](https://github.com/rubenelhore/realtime-chat)
-Scalable chat application with end-to-end encryption, file sharing, and AI-powered moderation.
+### 📊 [Simonkey Real-time Dashboard](https://simonkey-dashboard.web.app) 
+Real-time Dashboard with information of the data and analytics of the web-app Simonkey.
 
-**Tech Stack:** `React` `Socket.io` `Express` `MongoDB` `WebRTC`
+**Tech Stack:** `Vite` `React` `Typescritp` `Firebase` `Tailwind CSS`
+
+---
+
+### 📈 [Machine Learning Portfolio](https://rubenelhore.notion.site/Data-Science-Portfolio-15142fda6a0180969729f372382eabf3)
+Portfolio of Machine Learning projects.
+
+**Tech Stack:** `Python` `Looker` `SQL` `Neo4J` `Linux`
 
 ---
 
@@ -178,7 +192,7 @@ Scalable chat application with end-to-end encryption, file sharing, and AI-power
 
 | Metric | Value |
 |--------|--------|
-| 💻 **Projects Shipped** | 50+ |
+| 💻 **Projects Shipped** | 15+ |
 | ⏱️ **Years Coding** | 6+ |
 | 🛠️ **Technologies** | 20+ |
 | 📝 **Lines of Code** | 100K+ |
