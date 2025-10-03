@@ -21,7 +21,7 @@ const developer = {
   role: "Full Stack Developer & CEO",
   company: "Simonkey",
   mission: "Revolutionizing education through technology",
-  experience: "6+ years",
+  experience: "4+ years",
   passion: ["AI/ML", "EdTech", "Fintech"],
   location: "Mexico City, Mexico",
   
@@ -39,7 +39,7 @@ const developer = {
 developer.startup.launch();
 ```
 
-🎯 **Full Stack Developer** and **Tech Entrepreneur** with 6+ years building innovative solutions
+🎯 **Full Stack Developer** and **Tech Entrepreneur** with 4+ years building innovative solutions
 
 💡 As **Co-Founder and CEO of Simonkey**, I lead the development of AI/ML-powered educational platforms
 
@@ -193,7 +193,7 @@ Portfolio of Machine Learning projects.
 | Metric | Value |
 |--------|--------|
 | 💻 **Projects Shipped** | 15+ |
-| ⏱️ **Years Coding** | 6+ |
+| ⏱️ **Years Coding** | 4+ |
 | 🛠️ **Technologies** | 20+ |
 | 📝 **Lines of Code** | 100K+ |
 | ☕ **Coffee Cups** | ∞ |
